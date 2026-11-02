@@ -501,6 +501,16 @@
         font-size: 1.25rem;
         font-weight: 600;
         color: $color-text-light;
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+
+            &:hover {
+                color: $color-brass;
+            }
+        }
     }
 
     %tag-pill {
@@ -545,6 +555,19 @@
 
     &__time {
         @extend %tag-pill;
+    }
+
+    &__ticket {
+        a {
+            @extend %tag-pill;
+            text-decoration: none;
+            transition: all 0.3s ease;
+
+            &:hover {
+                color: $color-brass;
+                background: rgba($color-brass, 0.1);
+            }
+        }
     }
 
     &__link {

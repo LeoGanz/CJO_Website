@@ -4,9 +4,9 @@ import { initGallery } from './scripts/gallery';
 import { initSocialMedia } from './scripts/social';
 import { initForms } from './scripts/forms';
 import { initImages } from './scripts/images';
-import { initFog } from './scripts/fog';
+//import { initFog } from './scripts/fog';
 import { initYouTube } from './scripts/youtube';
-import { initConcertButtonWidths } from './scripts/tourDates';
+import { initConcertButtonWidths, initTimedTicketReleases } from './scripts/tourDates';
 
 // Initialize all modules
 initAnimations();
@@ -15,8 +15,9 @@ initGallery();
 initSocialMedia();
 initForms();
 initImages();
-initFog();
+//initFog();
 initYouTube();
+initTimedTicketReleases();
 initConcertButtonWidths();
 
 // =========================================

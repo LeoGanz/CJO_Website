@@ -558,6 +558,10 @@
     }
 
     &__ticket {
+        &:not(:has(a)) {
+            @extend %tag-pill;
+        }
+
         a {
             @extend %tag-pill;
             text-decoration: none;
